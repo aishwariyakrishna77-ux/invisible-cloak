@@ -1,0 +1,6 @@
+{
+  "name": "Invisible Cloak",
+  "description": "An interactive real-time computer vision Invisible Cloak application in your browser, along with a complete Python package with OpenCV & NumPy code, setup guides, and troubleshooting instructions.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
